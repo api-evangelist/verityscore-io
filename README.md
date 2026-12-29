@@ -64,5 +64,112 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Verity Score is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://verityscore.io/
+Verity Score provides a Shopify GEO application that leverages artificial intelligence to improve product visibility across AI assistants and search engines. The platform audits Shopify stores, identifies gaps in AI-driven product recommendations, and automatically generates content to enhance discoverability. Features include AI shopper tests, product answer generation, buyer question handling, fix prioritization, AI article creation, and traffic monitoring. Merchants can install the free app, track AI queries over time, and access actionable insights to boost sales and SEO performance.
+
+**Areas:** Company · AI · Shopify · E-commerce · SEO
+
+## Verity Score on APIs.io
+
+Everything profiled for Verity Score is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/verityscore-io/](https://apis.io/providers/verityscore-io/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Verity Score Knowledge Base](https://apis.io/apis/verityscore-io/verity-score-knowledge-base/) — Base de connaissances GEO - Guides experts IA | Verity Score
+- [Verity Score API](https://apis.io/apis/verityscore-io/verityscore-io-api/) — Verity Score API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-28); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Verity Score API Rules](https://apis.io/rules/verityscore-io/verityscore-io-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Verity Score Domain Security](https://apis.io/security/verityscore-io/verityscore-io-domain-security/)
+- [Verity Score Vulnerability Disclosure](https://apis.io/security/verityscore-io/verityscore-io-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Verity Score Plans Pricing](https://apis.io/plans/verityscore-io/verityscore-io-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://verityscore.io/)
+- [Documentation](https://verityscore.io/en/)
+- [Getting started](https://verityscore.io/en/)
+- [API reference](https://verityscore.io/en/)
+- [Pricing](https://verityscore.io/en/pricing/)
+- [Support](https://verityscore.io/en/about/)
+- [Blog](https://verityscore.io/en/blog/)
+- [Security](https://verityscore.io/.well-known/security.txt)
+- [Privacy policy](https://verityscore.io/fr/privacy/)
+
+## API Evangelist rating
+
+**Kin Score 45.9** — developing · rubric 0.30.0 · scored 2026-12-28
+
+| Facet | Score |
+|---|---|
+| Discoverability | 75.0 |
+| Contract quality | 38.7 |
+| Contract governance | 79.1 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 42.9 |
+| Access clarity | 40.0 |
+
+**Agent readiness 43.7** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | deployed |
+| Agent Card | flavored (partial credit) |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | documented (partial credit) |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | self |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/verityscore-io/](https://apis.io/providers/verityscore-io/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Verity Score: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/verityscore-io/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
